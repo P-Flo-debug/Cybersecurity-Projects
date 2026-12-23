@@ -11,11 +11,14 @@ The goal of this investigation was to utilize **Autopsy 4.22.1** to analyze the 
 
 ## Key Findings
 * **Outside Criticism:** Found an email from a member of the public urging Lay to donate the more than $100 million the writer said he made selling Enron stock. The writer also pointed to news reports that he was encouraging employees to keep investing while he sold.
-* **Internal Morale:** Found an email from an employee writing directly to Lay about falling morale and the stress people were under.
-* **Limits of the Evidence:** The emails show how Lay communicated and how others saw him. They do not show technical accounting decisions or prove insider trading on their own.
+* **Internal Morale:** Found an email from an employee writing directly to Lay about falling morale and coworkers who seemed to be giving up.
+* **Limits of the Evidence:** These emails show how an employee and the public saw the situation. They do not show technical accounting decisions or prove insider trading on their own.
 
 ## Next Steps
 * Expand the keyword list with terms such as `morale`, `whistleblower`, `stress`, `bankruptcy`, and `debt`.
 
 ## Deliverables
-* **[Full Forensic Report](./Enron_Forensics_Analysis_Report.pdf)**
+* **[Analysis Report](./Enron_Forensics_Analysis_Report.pdf)**
+
+## Data Source
+EDRM Enron Email Data Set, produced by [ZL Technologies, Inc.](http://www.zlti.com), licensed under [Creative Commons Attribution 3.0 United States](http://creativecommons.org/licenses/by/3.0/us/).
