@@ -14,6 +14,11 @@ The goal of this investigation was to utilize **Autopsy 4.22.1** to analyze the 
 * **Internal Morale:** Found an email from an employee writing directly to Lay about falling morale and coworkers who seemed to be giving up.
 * **Limits of the Evidence:** These emails show how an employee and the public saw the situation. They do not show technical accounting decisions or prove insider trading on their own.
 
+## Follow-Up Review (December 2026)
+The .pst file was reviewed again with a [Python script](./count_letters.py), written with help from an AI assistant. The donation email turned out to be part of a mass letter campaign:
+* 1,131 nearly identical copies, sent within about 20 hours and dated January 30, 2002 (UTC).
+* All of them were in the Deleted Items folder.
+
 ## Next Steps
 * Expand the keyword list with terms such as `morale`, `whistleblower`, `stress`, `bankruptcy`, and `debt`.
 
