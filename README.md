@@ -16,6 +16,12 @@ An in-depth forensic analysis of the Kenneth Lay email corpus using Autopsy to i
 * **Key Skills:** Digital Forensics, Keyword Indexing, Metadata Analysis, Timeline Reconstruction.
 * **[View Project Details](./project-02)**
 
+### 🔎 Project 3: Keylogger Incident Investigation
+An incident investigation of a compromised Windows workstation, from the first suspicious process to the likely origin.
+* **Tools:** Process Explorer, Wireshark, Windows Registry.
+* **Key Skills:** Incident Response, Malware Analysis, Persistence Analysis.
+* **[View Project Details](./project-03)**
+
 ---
 
 ## 🛠️ Technical Toolkit
