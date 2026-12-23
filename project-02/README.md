@@ -1,18 +1,21 @@
 # Digital Forensics: Enron Email Analysis (Kenneth Lay Corpus)
 
 ## Objective
-The goal of this investigation was to utilize **Autopsy 4.22.1** to analyze the email communications of Kenneth Lay (former Enron CEO) to identify evidence of insider trading, declining company morale, and executive awareness of financial instability.
+The goal of this investigation was to utilize **Autopsy 4.22.1** to analyze the email communications of Kenneth Lay (former Enron CEO) to look for messages about his stock sales, declining company morale, and how he presented Enron's condition as it collapsed.
 
 ## Methodology
 1. **Data Acquisition:** Imported the `Kenneth Lay.pst` logical data source into Autopsy.
-2. **Analysis:** Configured ingest modules to process metadata and index email content.
-3. **Investigation:** Performed targeted keyword searches for terms such as: `trade`, `stock`, `money`, `morale`, and `whistleblower`.
-4. **Timeline Reconstruction:** Analyzed email timestamps to compare internal executive messaging against public statements.
+2. **Analysis:** Configured ingest modules to process metadata and index the content of 9,991 email messages.
+3. **Investigation:** Performed targeted keyword searches for terms including `trade`, `trading`, `stocks`, and `money`, which contributed to more than 25,000 keyword hits to narrow down.
+4. **Filtering:** Narrowed messages by keyword, sender, and date range to find conversations connected to the scandal.
 
 ## Key Findings
-* **Insider Perspectives:** Identified external emails (e.g., KC Hatcher) highlighting the public's perception of Lay's $100M stock sale.
-* **Internal Morale:** Discovered direct employee communications (e.g., Stephen Perich) regarding extreme stress and falling company morale.
-* **Tool Proficiency:** Successfully navigated Autopsy's keyword hits and metadata views to filter high-volume data into actionable evidence.
+* **Outside Criticism:** Found an email from a member of the public urging Lay to donate the more than $100 million the writer said he made selling Enron stock. The writer also pointed to news reports that he was encouraging employees to keep investing while he sold.
+* **Internal Morale:** Found an email from an employee writing directly to Lay about falling morale and the stress people were under.
+* **Limits of the Evidence:** The emails show how Lay communicated and how others saw him. They do not show technical accounting decisions or prove insider trading on their own.
+
+## Next Steps
+* Expand the keyword list with terms such as `morale`, `whistleblower`, `stress`, `bankruptcy`, and `debt`.
 
 ## Deliverables
-* **[Full Forensic Report](./Enron_Forensics_Analysis_Report.pdf)** (Renamed your PDF)
+* **[Full Forensic Report](./Enron_Forensics_Analysis_Report.pdf)**

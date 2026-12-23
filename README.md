@@ -11,9 +11,9 @@ A controlled penetration test demonstrating the exploitation of a known backdoor
 * **[View Project Details](./project-01.md)**
 
 ### 🔍 Project 2: Digital Forensics – Enron Email Investigation
-An in-depth forensic analysis of the Kenneth Lay email corpus using Autopsy to identify artifacts of executive misconduct and internal corporate sentiment.
+A forensic analysis of the Kenneth Lay email corpus using Autopsy to identify employee morale concerns and outside criticism of his stock sales.
 * **Tools:** Autopsy 4.22.1
-* **Key Skills:** Digital Forensics, Keyword Indexing, Metadata Analysis, Timeline Reconstruction.
+* **Key Skills:** Digital Forensics, Keyword Indexing, Metadata Analysis, Email Filtering.
 * **[View Project Details](./project-02)**
 
 ### 🔎 Project 3: Keylogger Incident Investigation
