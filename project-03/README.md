@@ -50,3 +50,6 @@ This was a class lab for an information security seminar at Bunker Hill Communit
 * A tool reporting "n/a" does not mean nothing is there. Checking the registry by hand is what found the persistence.
 * Data theft can hide in normal traffic. This keylogger never contacted an outside server.
 * Logging decides how much you can prove. Without process creation auditing, I could not confirm what wrote the file to disk.
+
+### Full Report
+* 📄 **[Keylogger Incident Analysis Report (PDF)](./Keylogger_Incident_Analysis_Report.pdf)**: the complete investigation with screenshots. The lab password in Figure 5 is covered.
