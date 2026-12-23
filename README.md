@@ -4,6 +4,12 @@ Welcome to my professional portfolio. This repository documents hands-on labs an
 
 ## 📁 Featured Projects
 
+### 🏰 Active Directory Security Lab (separate repository)
+An Active Directory domain taken through a full security lifecycle: build, attack, harden, and detect. Capstone for the MassCyberCenter Cybersecurity Mentorship Program.
+* **Tools:** Wazuh, Kali Linux, Python, VirtualBox.
+* **Key Skills:** Active Directory Security, SIEM Monitoring, System Hardening, Anomaly Detection.
+* **[View Project](https://github.com/P-Flo-debug/ad-security-lab)**
+
 ### 🛡️ Project 1: Metasploitable2 vsftpd 2.3.4 Backdoor Exploit
 A controlled penetration test demonstrating the exploitation of a known backdoor in a legacy FTP service to gain root-level access.
 * **Tools:** Metasploit, Nmap, Kali Linux, VirtualBox.
